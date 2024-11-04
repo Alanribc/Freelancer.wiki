@@ -21,4 +21,4 @@ O **TalentHub** tem como objetivo simplificar a conexão entre freelancers e cli
 
 <h2> ## Protótipo & Front-end </h1>
 
-![Protótipo](https://www.figma.com/design/xFVCg98eVOiZdsbWVkwr7N/TALENTHUB-Projeto-Joca?node-id=0-1&node-type=canvas&t=iKpClY58ZulVCZb6-0)
+![Protótipo do TalentHub](https://github.com/seuusuario/talenthub/raw/main/docs/prototipo.png)
