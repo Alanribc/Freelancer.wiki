@@ -19,6 +19,6 @@
 
 O **TalentHub** tem como objetivo simplificar a conexão entre freelancers e clientes, oferecendo uma plataforma completa e eficiente para contratação de serviços especializados. Com a possibilidade de gerenciar projetos, visualizar portfólios e manter comunicação direta, o TalentHub é ideal para empresas e profissionais independentes em busca de parcerias e talentos.
 
-<h2> # Protótipo & Front-end </h1>
+<h2> ## Protótipo & Front-end </h1>
 
-- [Protótipo no Figma](https://www.figma.com/design/xFVCg98eVOiZdsbWVkwr7N/TALENTHUB-Projeto-Joca?node-id=0-1&node-type=canvas&t=iKpClY58ZulVCZb6-0)
+![Protótipo](https://www.figma.com/design/xFVCg98eVOiZdsbWVkwr7N/TALENTHUB-Projeto-Joca?node-id=0-1&node-type=canvas&t=iKpClY58ZulVCZb6-0)
